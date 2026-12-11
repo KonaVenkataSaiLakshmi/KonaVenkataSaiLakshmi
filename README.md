@@ -1,8 +1,8 @@
 <h1 align="center">Kona Venkata Sai Lakshmi</h1>
 
 <p align="center">
-  <strong>Senior Software Engineer · Agentic AI · Java &amp; Async Systems</strong><br />
-  <em>AI-curious. Java-fluent. Non-blocking by design. Productive without shipping chaos.</em>
+  <strong>Senior Software Engineer · Agentic AI · Java, Kafka &amp; Distributed Systems</strong><br />
+  <em>AI-curious. Java-fluent. I like my workflows non-blocking and my production releases boring.</em>
 </p>
 
 <p align="center">
@@ -11,61 +11,49 @@
   </a>
 </p>
 
-<p align="center"><sub>Click the hero to explore the full interactive portfolio. Curiosity: infinite loop. Production releases: boring on purpose.</sub></p>
+<p align="center"><a href="https://konavenkatasailakshmi.github.io/Portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/kona-venkata-sai-lakshmi/">LinkedIn</a></p>
 
-### ⚡ Engineering dashboard
-
-<table align="center">
-  <tr><th>Signal</th><th>Status</th><th>Signal</th><th>Status</th></tr>
-  <tr><td>🧠 AI curiosity</td><td>Always on</td><td>☕ Java flow</td><td>Async / non-blocking</td></tr>
-  <tr><td>🎯 Current focus</td><td>Agentic AI + reliable platforms</td><td>📉 Latency win</td><td>24h → &lt;100 ms*</td></tr>
-  <tr><td>🔁 Delivery loop</td><td>Explore → prototype → measure → ship</td><td>🚀 Release target</td><td>Predictably boring</td></tr>
-</table>
-
-<p align="center"><sub>*One contact-retrieval workflow improved with asynchronous processing, caching, and request coalescing.</sub></p>
-
-<details>
-  <summary>🧠 What I build</summary>
-  <br />
-  I'm a Senior Software Engineer with <strong>6 years of experience</strong> building enterprise platforms across IBM and AT&amp;T. I love exploring AI, learn new domains quickly, and turn promising ideas into practical, secure software.
-  <br /><br />
-  My foundation is <strong>Java, asynchronous processing, and distributed systems</strong>. I also build Generative and Agentic AI workflows with LangGraph, schema-grounded RAG and NL-to-SQL, MCP integrations, and human-reviewed tool execution.
-</details>
-
-<details>
-  <summary>🧰 Tech stack</summary>
-  <br />
-  <strong>Languages &amp; backend:</strong> Java, Python, Spring Boot, REST APIs, asynchronous services<br />
-  <strong>Messaging &amp; data:</strong> Apache Kafka, Confluent Cloud, Redis, Oracle, Databricks, PySpark, Delta Lake<br />
-  <strong>AI:</strong> LangChain, LangGraph, multi-agent orchestration, RAG, NL-to-SQL, MCP<br />
-  <strong>Cloud &amp; operations:</strong> Microsoft Azure, Kubernetes, Docker, OpenTelemetry, Arize Phoenix
-</details>
-
-<details>
-  <summary>📈 Selected engineering impact</summary>
-  <br />
-  <ul>
-    <li>Improved one downstream contact-retrieval workflow from <strong>24 hours to under 100 ms</strong>.</li>
-    <li>Led a six-engineer initiative modernizing <strong>20 near-real-time modules</strong> to Kafka / Confluent Cloud.</li>
-    <li>Designed ingestion across <strong>60+ CDC tables and 8 schemas</strong> using 12 serverless pipelines.</li>
-    <li>Led modernization of <strong>30 enterprise transaction types</strong> from CORBA to REST.</li>
-  </ul>
-</details>
-
-<details>
-  <summary>🏆 Recognition</summary>
-  <br />
-  Recognized at AT&amp;T with <strong>2 Connection Awards and 1 Transformer Award</strong> during my first year. IBM and AT&amp;T teammates and leaders have also recognized my ownership, collaboration, learning, and delivery.
-</details>
-
-<details>
-  <summary>🔭 What I'm exploring</summary>
-  <br />
-  Agentic AI that stays grounded, observable, and safe; event-driven systems that keep work moving without blocking; and small automations that give teams more time for the interesting problems.
-</details>
+### 📡 Live engineering dashboard
 
 <p align="center">
-  <a href="https://konavenkatasailakshmi.github.io/Portfolio/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/kona-venkata-sai-lakshmi/">LinkedIn</a> ·
-  <a href="https://github.com/KonaVenkataSaiLakshmi">GitHub</a>
+  <img src="https://img.shields.io/website?url=https%3A%2F%2Fkonavenkatasailakshmi.github.io%2FPortfolio%2F&amp;label=portfolio%20live&amp;style=for-the-badge" alt="Live portfolio availability" />
+  <img src="https://img.shields.io/github/last-commit/KonaVenkataSaiLakshmi/Portfolio/gh-pages?label=last%20publish&amp;style=for-the-badge" alt="Most recent portfolio publish" />
+  <img src="https://img.shields.io/github/repo-count/KonaVenkataSaiLakshmi?label=public%20repos&amp;style=for-the-badge" alt="Public repository count" />
 </p>
+
+| Engineering signal | Status / measured impact |
+| --- | --- |
+| 🧠 Agentic AI | LangGraph multi-agent workflows, grounded NL-to-SQL, MCP tools, human approval |
+| ☕ Java &amp; async | Spring Boot services, asynchronous processing, Kafka, Redis |
+| 📨 Kafka | Led modernization of 20 near-real-time modules to Kafka / Confluent Cloud |
+| 🧱 Databricks | 60+ CDC tables · 8 schemas · 12 serverless pipelines |
+| 🛡️ Security | 30+ high-priority findings remediated in 30 days |
+| ⚡ Latency | One contact workflow: 24 hours → under 100 ms* |
+
+<sub>*Improved with asynchronous processing, caching, and request coalescing.</sub>
+
+### 🧠 AI work I do
+
+- **Enterprise schema-grounded agent platform:** Designed a LangGraph supervisor/multi-agent system with Neo4j schema grounding for NL-to-SQL, MCP integrations, RBAC, human approvals, and tracing.
+- **Reusable multi-agent workflow framework:** Built registry-driven parallel specialist execution with clarification, bounded memory, retries, PII redaction, human approval, and observability.
+
+### 🏗️ Systems I've built and modernized
+
+- **Java / asynchronous services:** Built Spring Boot services for asynchronous Oracle lookups; Redis caching and request coalescing took a specific contact-retrieval path from 24 hours to under 100 ms.
+- **Kafka / event-driven platforms:** Led a six-engineer initiative modernizing 20 DMAAP near-real-time modules to Kafka / Confluent Cloud, adding dead-letter handling, replay, monitoring, and AKS deployment patterns.
+- **Databricks / data engineering:** Designed registry-driven Auto Loader and DLT ingestion across 60+ CDC tables and 8 schemas using 12 serverless pipelines.
+- **Application security:** Contributed to Entra ID migration across 15 applications and Spring Boot modernization of 10 Struts apps; helped remediate 30+ high-priority findings in 30 days.
+
+### 🧰 Tech stack
+
+`Java` `Spring Boot` `Async / Event-Driven` `Apache Kafka` `Confluent Cloud` `Redis` `Python` `LangChain` `LangGraph` `RAG` `MCP` `Databricks` `PySpark` `Delta Lake` `Azure` `Kubernetes` `OAuth2 / OIDC` `Microsoft Entra ID` `OpenTelemetry`
+
+<details>
+  <summary>🏆 Recognition, learning &amp; a little more</summary>
+  <br />
+  Recognized at AT&amp;T with <strong>2 Connection Awards and 1 Transformer Award</strong> during my first year; also recognized by teammates and leaders at IBM and AT&amp;T for ownership, collaboration, learning, and delivery.
+  <br /><br />
+  I have a B.Tech in Computer Science &amp; Engineering and hold Microsoft Azure Fundamentals (AZ-900) and SAFe 5 Practitioner certifications.
+  <br /><br />
+  I keep exploring how agentic AI can stay grounded, observable, and safe—and how automation can give teams more time for the interesting problems. Curiosity runs continuously; the Java threads are managed.
+</details>

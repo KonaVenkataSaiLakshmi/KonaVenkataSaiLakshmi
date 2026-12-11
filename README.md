@@ -67,11 +67,14 @@
 <details>
   <summary>🧰 Tech stack</summary>
   <br />
-  <strong>Languages &amp; backend:</strong> Java, Python, Spring Boot, REST APIs, asynchronous services<br />
-  <strong>Messaging &amp; data:</strong> Apache Kafka, Confluent Cloud, Redis, Oracle, Databricks, PySpark, Delta Lake<br />
-  <strong>AI:</strong> LangChain, LangGraph, multi-agent orchestration, RAG, NL-to-SQL, MCP<br />
-  <strong>Cloud &amp; security:</strong> Microsoft Azure, Kubernetes, Docker, OAuth2 / OIDC, Microsoft Entra ID<br />
-  <strong>Observability:</strong> OpenTelemetry, Arize Phoenix
+  <table>
+    <tr><th>Area</th><th>Technologies</th></tr>
+    <tr><td>Languages &amp; backend</td><td>Java, Python, Spring Boot, REST APIs, asynchronous services</td></tr>
+    <tr><td>AI &amp; agents</td><td>LangChain, LangGraph, multi-agent orchestration, RAG, NL-to-SQL, MCP</td></tr>
+    <tr><td>Messaging &amp; data</td><td>Apache Kafka, Confluent Cloud, Redis, Oracle, Databricks, PySpark, Delta Lake</td></tr>
+    <tr><td>Cloud &amp; platform</td><td>Microsoft Azure, Kubernetes, Docker</td></tr>
+    <tr><td>Security &amp; observability</td><td>OAuth2 / OIDC, Microsoft Entra ID, OpenTelemetry, Arize Phoenix</td></tr>
+  </table>
 </details>
 
 <details>

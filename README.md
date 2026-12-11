@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://konavenkatasailakshmi.github.io/Portfolio/">
-    <img src="https://konavenkatasailakshmi.github.io/Portfolio/hero-preview.gif?v=1" alt="Animated preview of my portfolio hero sequence" width="720" />
+    <img src="https://konavenkatasailakshmi.github.io/Portfolio/hero-preview.gif?v=2" alt="Animated preview of my portfolio hero sequence" width="720" />
   </a>
 </p>
 

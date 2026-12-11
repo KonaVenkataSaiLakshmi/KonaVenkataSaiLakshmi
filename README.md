@@ -13,47 +13,73 @@
 
 <p align="center"><a href="https://konavenkatasailakshmi.github.io/Portfolio/">Portfolio</a> · <a href="https://www.linkedin.com/in/kona-venkata-sai-lakshmi/">LinkedIn</a></p>
 
-### 📡 Live engineering dashboard
+<details>
+  <summary>📡 Live engineering dashboard</summary>
+  <br />
+  <p align="center">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Fkonavenkatasailakshmi.github.io%2FPortfolio%2F&amp;label=portfolio%20live&amp;style=for-the-badge" alt="Live portfolio availability" />
+    <img src="https://img.shields.io/github/last-commit/KonaVenkataSaiLakshmi/Portfolio/gh-pages?label=last%20publish&amp;style=for-the-badge" alt="Most recent portfolio publish" />
+  </p>
+  <table>
+    <tr><th>Engineering signal</th><th>Status / measured impact</th></tr>
+    <tr><td>🧠 Agentic AI</td><td>LangGraph multi-agent workflows, grounded NL-to-SQL, MCP tools, human approval</td></tr>
+    <tr><td>☕ Java &amp; async</td><td>Spring Boot services, asynchronous processing, Kafka, Redis</td></tr>
+    <tr><td>📨 Kafka</td><td>20 near-real-time modules modernized to Kafka / Confluent Cloud</td></tr>
+    <tr><td>🧱 Databricks</td><td>60+ CDC tables · 8 schemas · 12 serverless pipelines</td></tr>
+    <tr><td>🛡️ Security</td><td>30+ high-priority findings remediated in 30 days</td></tr>
+    <tr><td>⚡ Latency</td><td>One contact workflow: 24 hours → under 100 ms*</td></tr>
+  </table>
+  <p><sub>*Improved with asynchronous processing, caching, and request coalescing.</sub></p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/website?url=https%3A%2F%2Fkonavenkatasailakshmi.github.io%2FPortfolio%2F&amp;label=portfolio%20live&amp;style=for-the-badge" alt="Live portfolio availability" />
-  <img src="https://img.shields.io/github/last-commit/KonaVenkataSaiLakshmi/Portfolio/gh-pages?label=last%20publish&amp;style=for-the-badge" alt="Most recent portfolio publish" />
-  <img src="https://img.shields.io/github/repo-count/KonaVenkataSaiLakshmi?label=public%20repos&amp;style=for-the-badge" alt="Public repository count" />
-</p>
+<details>
+  <summary>🧠 Agentic AI work</summary>
+  <br />
+  <strong>Enterprise schema-grounded agent platform:</strong> Designed a LangGraph supervisor/multi-agent system with Neo4j schema grounding for NL-to-SQL, MCP integrations, RBAC, human approvals, and tracing.
+  <br /><br />
+  <strong>Reusable multi-agent workflow framework:</strong> Built registry-driven parallel specialist execution with clarification, bounded memory, retries, PII redaction, human approval, and observability.
+</details>
 
-| Engineering signal | Status / measured impact |
-| --- | --- |
-| 🧠 Agentic AI | LangGraph multi-agent workflows, grounded NL-to-SQL, MCP tools, human approval |
-| ☕ Java &amp; async | Spring Boot services, asynchronous processing, Kafka, Redis |
-| 📨 Kafka | Led modernization of 20 near-real-time modules to Kafka / Confluent Cloud |
-| 🧱 Databricks | 60+ CDC tables · 8 schemas · 12 serverless pipelines |
-| 🛡️ Security | 30+ high-priority findings remediated in 30 days |
-| ⚡ Latency | One contact workflow: 24 hours → under 100 ms* |
+<details>
+  <summary>☕ Java &amp; asynchronous systems</summary>
+  <br />
+  Built Spring Boot services for asynchronous Oracle lookups. Redis caching and request coalescing improved a specific contact-retrieval path from <strong>24 hours to under 100 ms</strong>.
+</details>
 
-<sub>*Improved with asynchronous processing, caching, and request coalescing.</sub>
+<details>
+  <summary>📨 Kafka &amp; event-driven modernization</summary>
+  <br />
+  Led a six-engineer initiative modernizing <strong>20 DMAAP near-real-time modules</strong> to Kafka / Confluent Cloud, adding dead-letter handling, replay, monitoring, and AKS deployment patterns.
+</details>
 
-### 🧠 AI work I do
+<details>
+  <summary>🧱 Databricks &amp; data engineering</summary>
+  <br />
+  Designed registry-driven Auto Loader and DLT ingestion across <strong>60+ CDC tables and 8 schemas</strong> using 12 serverless pipelines.
+</details>
 
-- **Enterprise schema-grounded agent platform:** Designed a LangGraph supervisor/multi-agent system with Neo4j schema grounding for NL-to-SQL, MCP integrations, RBAC, human approvals, and tracing.
-- **Reusable multi-agent workflow framework:** Built registry-driven parallel specialist execution with clarification, bounded memory, retries, PII redaction, human approval, and observability.
+<details>
+  <summary>🛡️ Application security</summary>
+  <br />
+  Contributed to Entra ID migration across 15 applications and Spring Boot modernization of 10 Struts apps; helped remediate <strong>30+ high-priority findings in 30 days</strong>.
+</details>
 
-### 🏗️ Systems I've built and modernized
-
-- **Java / asynchronous services:** Built Spring Boot services for asynchronous Oracle lookups; Redis caching and request coalescing took a specific contact-retrieval path from 24 hours to under 100 ms.
-- **Kafka / event-driven platforms:** Led a six-engineer initiative modernizing 20 DMAAP near-real-time modules to Kafka / Confluent Cloud, adding dead-letter handling, replay, monitoring, and AKS deployment patterns.
-- **Databricks / data engineering:** Designed registry-driven Auto Loader and DLT ingestion across 60+ CDC tables and 8 schemas using 12 serverless pipelines.
-- **Application security:** Contributed to Entra ID migration across 15 applications and Spring Boot modernization of 10 Struts apps; helped remediate 30+ high-priority findings in 30 days.
-
-### 🧰 Tech stack
-
-`Java` `Spring Boot` `Async / Event-Driven` `Apache Kafka` `Confluent Cloud` `Redis` `Python` `LangChain` `LangGraph` `RAG` `MCP` `Databricks` `PySpark` `Delta Lake` `Azure` `Kubernetes` `OAuth2 / OIDC` `Microsoft Entra ID` `OpenTelemetry`
+<details>
+  <summary>🧰 Tech stack</summary>
+  <br />
+  <strong>Languages &amp; backend:</strong> Java, Python, Spring Boot, REST APIs, asynchronous services<br />
+  <strong>Messaging &amp; data:</strong> Apache Kafka, Confluent Cloud, Redis, Oracle, Databricks, PySpark, Delta Lake<br />
+  <strong>AI:</strong> LangChain, LangGraph, multi-agent orchestration, RAG, NL-to-SQL, MCP<br />
+  <strong>Cloud &amp; security:</strong> Microsoft Azure, Kubernetes, Docker, OAuth2 / OIDC, Microsoft Entra ID<br />
+  <strong>Observability:</strong> OpenTelemetry, Arize Phoenix
+</details>
 
 <details>
   <summary>🏆 Recognition, learning &amp; a little more</summary>
   <br />
   Recognized at AT&amp;T with <strong>2 Connection Awards and 1 Transformer Award</strong> during my first year; also recognized by teammates and leaders at IBM and AT&amp;T for ownership, collaboration, learning, and delivery.
   <br /><br />
-  I have a B.Tech in Computer Science &amp; Engineering and hold Microsoft Azure Fundamentals (AZ-900) and SAFe 5 Practitioner certifications.
+  B.Tech in Computer Science &amp; Engineering; Microsoft Azure Fundamentals (AZ-900) and SAFe 5 Practitioner certifications.
   <br /><br />
-  I keep exploring how agentic AI can stay grounded, observable, and safe—and how automation can give teams more time for the interesting problems. Curiosity runs continuously; the Java threads are managed.
+  Curiosity runs continuously; the Java threads are managed. I keep exploring how agentic AI can stay grounded, observable, and safe—and how automation can give teams more time for the interesting problems.
 </details>

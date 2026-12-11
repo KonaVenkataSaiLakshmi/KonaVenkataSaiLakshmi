@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://konavenkatasailakshmi.github.io/Portfolio/">
-    <img src="https://konavenkatasailakshmi.github.io/Portfolio/portfolio-preview.jpeg?v=5" alt="Preview of my engineering and AI portfolio" width="720" />
+    <img src="https://konavenkatasailakshmi.github.io/Portfolio/portfolio-preview.jpeg?v=6" alt="Preview of my engineering and AI portfolio" width="720" />
   </a>
 </p>
 
